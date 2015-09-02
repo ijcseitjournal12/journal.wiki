@@ -1,3 +1,16 @@
+<h4><a name="aug"></a>August 2015, Volume 5, Number 3/4</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><b><a href="http://airccse.org/journal/ijcseit/papers/5415ijcseit01.pdf" target="_blank">A Comparative Analysis of Progressive Multiple Sequence Alignment Approaches using UPGMA and Neighbor Join Based Guide Trees</a></b>
+Dega Ravi Kumar Yadav and Gunes Ercal, Southern Illinois University Edwardsville, USA</td>
+</tr>
+<tr>
+<td><b><a href="http://airccse.org/journal/ijcseit/papers/5415ijcseit02.pdf" target="_blank">Decentralized Supervision of Mobile Sensor Networks using Petri Net</a></b>
+Fatemeh Jafarinejad and Ali A. Pouyan, Shahrood University of Technology, Iran</td>
+</tr>
+</tbody>
+</table>
 <h4><a name="jan"></a>April 2015, Volume 5, Number 2</h4>
 <table class="show" width="100%" align="center">
 <tbody>
