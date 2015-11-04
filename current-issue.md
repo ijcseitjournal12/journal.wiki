@@ -1,3 +1,13 @@
+<h4><a name="aug"></a>October 2015, Volume 5, Number 5</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><b><a href="http://aircconline.com/ijcseit/V5N5/5515ijcseit01.pdf" target="_blank">A Comprehensive Study on Potential Research Opportunities of Big Data Analytics to Leverage the Transformation in Various Key Domains</a></b>
+V.V.R.Maheswara Rao, V.Valli Kumari and N.Silpa, Shri Vishnu Engineering College for Women, India</td>
+</tr>
+</tbody>
+</table>
+
 <h4><a name="aug"></a>August 2015, Volume 5, Number 3/4</h4>
 <table class="show" width="100%" align="center">
 <tbody>
