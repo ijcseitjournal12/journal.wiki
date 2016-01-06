@@ -3,7 +3,7 @@
 <table class="show" width="100%" align="center">
 <tbody>
 <tr>
-<td><b><a href="http://aircconline.com/ijcseit/V5N6/5615ijcseit01.pdf" target="_blank">Observational Discrete Lines for the Detection of Moving Vehicles in Road Traffic Surveillance</a></b>
+<td><b><a href="http://aircconline.com/ijcseit/V5N6/5615ijcseit01.pdf" target="_blank">Observational Discrete Lines for the Detection of Moving Vehicles in Road Traffic Surveillance</a></b><br>
 Odil Mamaraufov, Tashkent University of Information Technologies, Uzbekistan</td>
 </tr>
 </tbody>
