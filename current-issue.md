@@ -1,3 +1,14 @@
+
+<h4><a name="aug"></a>December 2015, Volume 5, Number 6</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><b><a href="http://aircconline.com/ijcseit/V5N6/5615ijcseit01.pdf" target="_blank">Observational Discrete Lines for the Detection of Moving Vehicles in Road Traffic Surveillance</a></b>
+Odil Mamaraufov, Tashkent University of Information Technologies, Uzbekistan</td>
+</tr>
+</tbody>
+</table>
+
 <h4><a name="aug"></a>October 2015, Volume 5, Number 5</h4>
 <table class="show" width="100%" align="center">
 <tbody>
