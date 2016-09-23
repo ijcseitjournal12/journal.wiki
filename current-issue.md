@@ -1,4 +1,4 @@
-<h4><a name="aug"></a>April 2016, Volume 6, Number 3</h4>
+<h4><a name="aug"></a>August 2016, Volume 6, Number 3</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <tr>
