@@ -73,7 +73,7 @@ Important Dates
 
 Submission Deadline: January 08, 2017, 2016<br>
 Notification :   February 08, 2017<br>
-Final Manuscript Due :  February 08, 2017<br>
+Final Manuscript Due :  February 16, 2017<br>
 Publication Date          : Determined by the Editor-in-Chief<br>
 
 For other details please visit : http://airccse.org/journal/ijcseit/ijcseit.html
