@@ -1,3 +1,21 @@
+<h4><a name="aug"></a>February 2017, Volume 7, Number 1</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><b><a href="http://aircconline.com/ijcseit/V6N4/6416ijcseit01.pdf" target="_blank">Correlation Based Fundamental Frequency Extraction Method in Noisy Speech Signal</a></b><br>
+Mirza A. F. M. Rashidul Hasan, University of Rajshahi, Bangladesh</td>
+</tr>
+
+<h4><a name="aug"></a>February 2017, Volume 7, Number 1</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><b><a href="http://aircconline.com/ijcseit/V7N1/7117ijcseit02.pdf" target="_blank">Exposure and Avoidance Mechanism of Black Hole and Jamming Attack in Mobile Ad hoc Network</a></b><br>
+Harsh Pratap Singh<sup>1</sup> and Rashmi Singh<sup>2</sup>, <sup>1</sup>Sri Satya Sai University of Technology and Medical Sciences, India and <sup>2</sup>Radharaman Institute of Technology and Science, India</td>
+</tr>
+</tbody>
+</table>
+
 <h4><a name="aug"></a>August 2016, Volume 6, Number 3</h4>
 <table class="show" width="100%" align="center">
 <tbody>
