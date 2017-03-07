@@ -2,9 +2,8 @@
 <table class="show" width="100%" align="center">
 <tbody>
 <tr>
-<td><b><a href="http://aircconline.com/ijcseit/V6N4/6416ijcseit01.pdf" target="_blank">Correlation Based Fundamental Frequency Extraction Method in Noisy Speech Signal</a></b><br>
+<td><b><a href="http://aircconline.com/ijcseit/V7N1/7117ijcseit01.pdf" target="_blank">Correlation Based Fundamental Frequency Extraction Method in Noisy Speech Signal</a></b><br>
 Mirza A. F. M. Rashidul Hasan, University of Rajshahi, Bangladesh</td>
-</tr>
 
 <h4><a name="aug"></a>February 2017, Volume 7, Number 1</h4>
 <table class="show" width="100%" align="center">
