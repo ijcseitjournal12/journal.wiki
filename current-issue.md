@@ -1,3 +1,10 @@
+<h4><a name="Apr"></a>April  2017,Volume 7,Number 2</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><b><a href="http://aircconline.com/ijcseit/V7N2/7217ijcseit01.pdf" target="_blank">Correlation Based Fundamental 
+Doris Caliz1, Loic Martínez1 and Richart Caliz2, 1Madrid Polytechnic University, Spain and 2National Polytechnic 
+University, Ecuador
 <h4><a name="aug"></a>February 2017, Volume 7, Number 1</h4>
 <table class="show" width="100%" align="center">
 <tbody>
