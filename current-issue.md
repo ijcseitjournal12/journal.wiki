@@ -5,12 +5,33 @@
 <td><b><a href="http://aircconline.com/ijcseit/V7N2/7217ijcseit01.pdf" target="_blank">Correlation Based Fundamental 
 Doris Caliz1, Loic Martínez1 and Richart Caliz2, 1Madrid Polytechnic University, Spain and 2National Polytechnic 
 University, Ecuador
+<h4><a name="aug"></a>August 2017, Volume 7, Number 4</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><b><a href="http://aircconline.com/ijcseit/V7N4/7417ijcseit01.pdf" target="_blank">
+Scientific Workflow Clustering Based on Motif Discovery </a></b><br>
+Tahereh Koohi-Var and Morteza Zahedi, Shahrood University of Technology, Iran</td>
+
+<h4><a name="aug"></a>June 2017, Volume 7, Number 3</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><b><a href="http://aircconline.com/ijcseit/V7N3/7317ijcseit01.pdf" target="_blank">
+Use of Management Information System by Farmers for Improve Productivity in Kayah State</a></b><br>
+Hlaing Htake Khaung Tin, University of Computer Studies, Myanmar</td>
 <h4><a name="aug"></a>February 2017, Volume 7, Number 1</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <tr>
 <td><b><a href="http://aircconline.com/ijcseit/V7N1/7117ijcseit01.pdf" target="_blank">Correlation Based Fundamental Frequency Extraction Method in Noisy Speech Signal</a></b><br>
 Mirza A. F. M. Rashidul Hasan, University of Rajshahi, Bangladesh</td>
+
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><b><a href="http://aircconline.com/ijcseit/V7N3/7317ijcseit02.pdf" target="_blank">Formalization of a Hospital Management System</a></b><br>
+Okpor Margaret Dumebi, Delta State Polytechnic, Nigeria</td>
 
 <h4><a name="aug"></a>February 2017, Volume 7, Number 1</h4>
 <table class="show" width="100%" align="center">
