@@ -69,10 +69,10 @@ e-Learning, e-Business, Enterprise Information Systems and e-Government
 
 Paper Submission
 <p style="text-align: justify;">Authors are invited to submit papers for this journal through E-mail: ijcseitjournal@yahoo.com or ijcseitjournal@airccse.org . Submissionsmust be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal.</p>
-Important Dates
+Important Dates<br>
 
-Submission Deadline  : October 14, 2017
-Notification                   : November 14, 2017
-Final Manuscript Due : November 21, 2017
+Submission Deadline  : October 14, 2017<br>
+Notification                   : November 14, 2017<br>
+Final Manuscript Due : November 21, 2017<br>
 Publication Date          : Determined by the Editor-in-Chief
 For other details please visit : http://airccse.org/journal/ijcseit/ijcseit.html
