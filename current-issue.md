@@ -1,3 +1,17 @@
+<h4><a name="Apr"></a>October 2017, Volume 7, Number 5</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><b><a href="http://aircconline.com/ijcseit/V7N5/7517ijcseit01.pdf" target="_blank">Multi-Agent Based IoT Smart Waste Monitoring and Collection Architecture</a><br>
+Eunice David Likotiko, Devotha Nyambo and Joseph Mwangoka, The Nelson Mandela African Institution of Science 
+and Technology (NM-AIST), Tanzania
+<h4><a name="Apr"></h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><b><a href="http://aircconline.com/ijcseit/V7N5/7517ijcseit02.pdf">Friend Suggestion System for the Social Network Based on User Behavior</a><br>
+Shamsu Shehu, Al-Qalam University Katsina, Nigeria
+
 <h4><a name="Apr"></a>April  2017,Volume 7,Number 2</h4>
 <table class="show" width="100%" align="center">
 <tbody>
