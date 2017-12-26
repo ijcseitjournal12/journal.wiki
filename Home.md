@@ -1,3 +1,5 @@
+## ### ### # 
+***
 <p style="text-align: center;">International Journal of Computer Science, Engineering and Information Technology(IJCSEIT)</p>
 <p style="text-align: center;">ISSN: 2231 - 3117 [Online] ; 2231 - 3605 [Print]</p>
 <p style="text-align: center;">http://airccse.org/journal/ijcseit/ijcseit.html</p>
@@ -68,11 +70,12 @@ Recent Trends in Information technology
 e-Learning, e-Business, Enterprise Information Systems and e-Government
 
 Paper Submission
-<p style="text-align: justify;">Authors are invited to submit papers for this journal through E-mail: ijcseitjournal@yahoo.com or ijcseitjournal@airccse.org . Submissionsmust be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal.</p>
+<p style="text-align: justify;">Authors are invited to submit papers for this journal through E-mail: ijcseitjournal@yahoo.com or ijcseitjournal@airccse.org . Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal.</p>
 Important Dates<br><br>
 
-Submission Deadline   :  December 23, 2017<br>
-Notification                   :January 23, 2018<br>
-Final Manuscript Due : January 31, 2018<br>
+Submission Deadline   :  January 06, 2018<br>
+Notification                   :February 06, 2018<br>
+Final Manuscript Due : February 08, 2018<br>
 Publication Date           : Determined by the Editor-in-Chief<br><br>
 For other details please visit : http://airccse.org/journal/ijcseit/ijcseit.html
+***
