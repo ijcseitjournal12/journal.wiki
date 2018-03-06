@@ -1,9 +1,15 @@
 <h4><b style="color: red;">February 2018, Volume 8, Number 1</b></h4>
 <a href="http://aircconline.com/ijcseit/V8N1/8118ijcseit01.pdf" target="blank" ><b>Employers' Needs for Computer Science, Information Technology and Software Engineering Skills Among New Graduates<b></a><br>
 Christopher Scaffidi, Oregon State University, US<br><br>
-<a href="http://aircconline.com/ijcseit/V8N1/8118ijcseit02.pdf" target="blank" >Development of an Empirical Model to Assess Attention Level and Control Driver's Attention</a><br>
+<a href="http://aircconline.com/ijcseit/V8N1/8118ijcseit02.pdf" target="blank" ><b>Development of an Empirical Model to Assess Attention Level and Control Driver's Attention</b></a><br>
 MuniraAkterLata, MdMahmudur Rahman, Mohammad Abu Yousuf, Md. Ibrahim Al Ananya, Devzani Roy and 
 Alvi Mahadi, Jahangirnagar University, Bangladesh
+<br>
+<h4><b style="color: red;">December 2017, Volume 7, Number 6</b></h4>
+<a href="http://aircconline.com/ijcseit/V7N6/7617ijcseit01.pdf" target="blank" ><b>Malicious URL Detection Using Convolutional Neural Network<b></a><br>
+Farhan Douksieh Abdi and Lian Wenjuan, Shandong University of Science and Technology, China<br><br>
+<a href="http://aircconline.com/ijcseit/V7N6/7617ijcseit02.pdf" target="blank" ><b>Citizens' Acceptance of E-Government Services</b></a><br>
+Yasemin Cetin-Kaya and Mahir Kaya, Gaziosmanpasa University, Turkey
 <br>
 <h4><a name="Apr"></a>October 2017, Volume 7, Number 5</h4>
 <table class="show" width="100%" align="center">
