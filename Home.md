@@ -74,7 +74,7 @@ Paper Submission
 Important Dates<br><br>
 
 Submission Deadline:August 25, 2018<br>
-Notification:september 25, 2018<br>
+Notification:September 25, 2018<br>
 Final Manuscript Due :October 02, 2018<br>
 Publication Date:Determined by the Editor-in-Chief<br><br>
 For other details please visit : http://airccse.org/journal/ijcseit/ijcseit.html
