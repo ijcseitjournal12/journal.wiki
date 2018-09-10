@@ -1,3 +1,5 @@
+<h4><b style="color: red;">August 2018, Volume 8, Number 4</b></h4>
+<a href="http://aircconline.com/ijcseit/V8N4/8418ijcseit01.pdf" target="blank" ><b>Analysis of Existing Trailers' Container Lock Systems<b></a><br>Semwogerere Twaibu1, Byamugisha Nathan1, Matovu Davis1, Ocen Gilbert1 and Namwanje Sophie1,2, 1Busitema University, Uganda and 2Islamic University in Uganda, Uganda<br><br>
 <h4><b style="color: red;">June 2018, Volume 8, Number 2/3</b></h4>
 <a href="http://aircconline.com/ijcseit/V8N3/8318ijcseit01.pdf" target="blank" ><b>Randomized Steganography in Skin Tone Images<b></a><br>Ashita K and Smitha Vas P, LBS Institute of Technology for Women, India<br><br>
 <h4><b style="color: red;">February 2018, Volume 8, Number 1</b></h4>
