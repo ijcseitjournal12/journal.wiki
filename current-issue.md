@@ -1,3 +1,9 @@
+<h4><b style="color: red;">December 2018, Volume 8, Number 5/6</b></h4>
+<a href="http://aircconline.com/ijcseit/V8N6/8618ijcseit01.pdf" target="blank" ><b>Generalized Power Allocation (GPA) Scheme for Non-Orthogonal Multiple Access (NOMA) Based Wireless Communication System<b></a><br>Tofail Ahmed<sup>1</sup>, Rubaiyat Yasmin<sup>2</sup>,  Halida Homyara<sup>2</sup>and M.A.F.M Rashidul Hasan<sup>2</sup>, <sup>1</sup>Bangladesh Army University of Engineering and Technology, Bangladesh  and <sup>2</sup>University of Rajshahi, Bangladesh<br><br>
+
+<a href="http://aircconline.com/ijcseit/V8N6/8618ijcseit02.pdf" target="blank" ><b>A SURVEY OF EMPLOYERS’ NEEDS FOR
+TECHNICAL AND SOFT SKILLS AMONG NEW GRADUATES <b></a><br>Christopher Scaffidi ,School of Electrical Engineering and Computer Science,Oregon State University, US <br><br>
+
 <h4><b style="color: red;">August 2018, Volume 8, Number 4</b></h4>
 <a href="http://aircconline.com/ijcseit/V8N4/8418ijcseit01.pdf" target="blank" ><b>Analysis of Existing Trailers' Container Lock Systems<b></a><br>Semwogerere Twaibu1, Byamugisha Nathan1, Matovu Davis1, Ocen Gilbert1 and Namwanje Sophie1,2, 1Busitema University, Uganda and 2Islamic University in Uganda, Uganda<br><br>
 <h4><b style="color: red;">June 2018, Volume 8, Number 2/3</b></h4>
