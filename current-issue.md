@@ -1,3 +1,6 @@
+<h4><b style="color: red;">April 2019, Volume 9, Number 1/2</b></h4>
+<a href="http://aircconline.com/ijcseit/V9N2/9219ijcseit01.pdf" target="blank" ><b>A New Method of Small-Signal Calibration Based on Kalman Filter<b></a><br>XU Yi-xiong<sup>1</sup>, WANG Cheng-jun<sup>2</sup>,  XU Ya-jun<sup>3</sup>and YANG Jiang-wei<sup>4</sup>, <sup>1,2,3,4</sup>Shanghai Aerospace Control Technology Institute, China<br><br>
+
 <h4><b style="color: red;">December 2018, Volume 8, Number 5/6</b></h4>
 <a href="http://aircconline.com/ijcseit/V8N6/8618ijcseit01.pdf" target="blank" ><b>Generalized Power Allocation (GPA) Scheme for Non-Orthogonal Multiple Access (NOMA) Based Wireless Communication System<b></a><br>Tofail Ahmed<sup>1</sup>, Rubaiyat Yasmin<sup>2</sup>,  Halida Homyara<sup>2</sup>and M.A.F.M Rashidul Hasan<sup>2</sup>, <sup>1</sup>Bangladesh Army University of Engineering and Technology, Bangladesh  and <sup>2</sup>University of Rajshahi, Bangladesh<br><br>
 
