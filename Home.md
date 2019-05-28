@@ -1,4 +1,3 @@
-## ### ### # 
 ***
 <p style="text-align: center;">International Journal of Computer Science, Engineering and Information Technology(IJCSEIT)</p>
 <p style="text-align: center;">ISSN: 2231 - 3117 [Online] ; 2231 - 3605 [Print]</p>
@@ -73,9 +72,9 @@ Paper Submission
 <p style="text-align: justify;">Authors are invited to submit papers for this journal through E-mail: ijcseitjournal@yahoo.com or ijcseitjournal@airccse.org . Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal.</p>
 Important Dates<br><br>
 
-Submission Deadline: May 25, 2019<br>
-Notification : June 25, 2019<br>
-Final Manuscript Due : July 03, 2019<br>
+Submission Deadline: June 01, 2019<br>
+Notification : July 01, 2019<br>
+Final Manuscript Due : July 09, 2019<br>
 Publication Date:Determined by the Editor-in-Chief<br><br>
 For other details please visit : http://airccse.org/journal/ijcseit/ijcseit.html
 ***
