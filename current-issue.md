@@ -1,3 +1,8 @@
+<h4><b style="color: red;">June 2019, Volume 9, Number 3</b></h4>
+<a href="http://aircconline.com/ijcseit/V9N3/9319ijcseit01.pdf" target="blank" ><b>GREEN ICT POLICY MATURITY FOR
+ACTUALIZATION OF SUSTAINABLE COMPUTINGIN DEVELOPING NATIONS<b></a><br>XU Yi-xiong<sup>1</sup>, WANG Cheng-jun<sup>2</sup>,  XU Ya-jun<sup>3</sup>and YANG Jiang-wei<sup>4</sup>, <sup>1,2,3,4</sup>Franklin Wabwoba
+Kibabii University, Department of Information Technology<br><br>
+
 <h4><b style="color: red;">April 2019, Volume 9, Number 1/2</b></h4>
 <a href="http://aircconline.com/ijcseit/V9N2/9219ijcseit01.pdf" target="blank" ><b>A New Method of Small-Signal Calibration Based on Kalman Filter<b></a><br>XU Yi-xiong<sup>1</sup>, WANG Cheng-jun<sup>2</sup>,  XU Ya-jun<sup>3</sup>and YANG Jiang-wei<sup>4</sup>, <sup>1,2,3,4</sup>Shanghai Aerospace Control Technology Institute, China<br><br>
 
