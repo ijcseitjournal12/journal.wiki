@@ -1,6 +1,9 @@
+<h4><b style="color: red;">August 2019, Volume 9, Number 4</b></h4>
+<a href="http://aircconline.com/ijcseit/V9N4/9419ijcseit01.pdf" target="blank" ><b>An Analysis of Surface and Growth Differences in Plants of Different Stages Using Image Processing<b></a><br>Faizur Rashid and Tamirat Delesa, Haramaya University, Ethiopia<br><br>
+
 <h4><b style="color: red;">June 2019, Volume 9, Number 3</b></h4>
 <a href="http://aircconline.com/ijcseit/V9N3/9319ijcseit01.pdf" target="blank" ><b>GREEN ICT POLICY MATURITY FOR
-ACTUALIZATION OF SUSTAINABLE COMPUTINGIN DEVELOPING NATIONS<b></a><br>XU Yi-xiong<sup>1</sup>, WANG Cheng-jun<sup>2</sup>,  XU Ya-jun<sup>3</sup>and YANG Jiang-wei<sup>4</sup>, <sup>1,2,3,4</sup>Franklin Wabwoba
+ACTUALIZATION OF SUSTAINABLE COMPUTING IN DEVELOPING NATIONS<b></a><br>XU Yi-xiong<sup>1</sup>, WANG Cheng-jun<sup>2</sup>,  XU Ya-jun<sup>3</sup>and YANG Jiang-wei<sup>4</sup>, <sup>1,2,3,4</sup>Franklin Wabwoba
 Kibabii University, Department of Information Technology<br><br>
 
 <h4><b style="color: red;">April 2019, Volume 9, Number 1/2</b></h4>
