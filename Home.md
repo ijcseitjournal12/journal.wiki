@@ -1,7 +1,7 @@
 ***
-<p style="text-align: center;">International Journal of Computer Science, Engineering and Information Technology(IJCSEIT)</p>
-<p style="text-align: center;">ISSN: 2231 - 3117 [Online] ; 2231 - 3605 [Print]</p>
-<p style="text-align: center;">http://airccse.org/journal/ijcseit/ijcseit.html</p>
+<p style="text-align: center;">International Jour> > nal of Computer Science, Engineering and Information Technology(IJCSEIT)</p>
+> > <p style="text-align: center;">ISSN: 2231 - 3117 [Online] ; 2231 - 3605 [Print]</p>
+> > <p style="text-align: center;">http://airccse.org/journal/ijcseit/ijcseit.html</p>
 Scope &amp; Topics
 <p style="text-align: justify;">International Journal of Computer Science, Engineering and Information Technology (IJCSEIT) will provide an excellent international forum for sharing knowledge and results in theory, methodology and applications of Computer Science, Engineering and Information Technology. The Journal looks for significant contributions to all major fields of the Computer Science and Information Technology in theoretical and practical aspects. The aim of the Journal is to provide a platform to the researchers and practitioners from both academia as well as industry to meet and share cutting-edge development in the field.</p>
 All submissions must describe original research, not published or currently under review for another conference or journal. Topics of interest include, but are not limited to, the following.
@@ -72,9 +72,9 @@ Paper Submission
 <p style="text-align: justify;">Authors are invited to submit papers for this journal through E-mail: ijcseitjournal@yahoo.com or ijcseit@aircconline.com . Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal.</p>
 Important Dates<br><br>
 
-Submission Deadline: April 25, 2026<br>
-Notification : May 25, 2026<br>
-Final Manuscript Due : June 01, 2026<br>
+Submission Deadline: May 10, 2026<br>
+Notification : June 02, 2026<br>
+Final Manuscript Due : June 09, 2026<br>
 Publication Date: Determined by the Editor-in-Chief<br><br>
 For other details please visit : http://airccse.org/journal/ijcseit/ijcseit.html
 ***
