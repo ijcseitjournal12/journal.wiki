@@ -1,5 +1,6 @@
 ***
 <p style="text-align: center;">International Journal  of Computer Science, Engineering and Information Technology(IJCSEIT)</p>
+<p align="center"><font color="#FF0000"><font size="4px">International Journal of Computer Science, Engineering and Information Technology (IJCSEIT)</font></font></p>
  <p style="text-align: center;">ISSN: 2231 - 3117 [Online] ; 2231 - 3605 [Print]</p>
  <p style="text-align: center;">http://airccse.org/journal/ijcseit/ijcseit.html</p>
 Scope &amp; Topics
