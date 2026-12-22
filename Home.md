@@ -73,9 +73,9 @@ Paper Submission
 <p style="text-align: justify;">Authors are invited to submit papers for this journal through E-mail: ijcseitjournal@yahoo.com or ijcseit@aircconline.com . Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal.</p>
 Important Dates<br><br>
 
-Submission Deadline:   December 19, 2026<br>
-Notification :   January 19, 2027<br>
-Final Manuscript Due :   January 26, 2027<br>
+Submission Deadline:   December 26, 2026<br>
+Notification :   January 26, 2027<br>
+Final Manuscript Due :   February 02, 2027<br>
 Publication Date: Determined by the Editor-in-Chief<br><br>
 For other details please visit : http://airccse.org/journal/ijcseit/ijcseit.html
 ***
